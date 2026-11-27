@@ -11,6 +11,5 @@ I'm interested in AI agents, automation, and turning user needs into clear requi
 ## Featured projects
 - **[pegasus-ai-agent](https://github.com/zehrapolatdemir/pegasus-ai-agent)**: RAG-based customer assistant with intent routing, Pinecone and Redis caching
 - **[travel-ai-agent](https://github.com/zehrapolatdemir/travel-ai-agent)**: AI agent that answers travel questions using live data from external APIs
-- **[n8n-workflows](https://github.com/zehrapolatdemir/n8n-workflows)**: automation experiments with LLMs and data pipelines
 
 📫 zehra.polatdemir.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/zehra-polatdemir-11104a333/)
